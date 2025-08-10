@@ -1,0 +1,26 @@
+2024-12-04 09:15:58 [main] INFO  com.example.EjemploTicketMaster - [ Empieza la venta de tickets. Se esperan 5 fans, y un total de 10 entradas ]
+2024-12-04 09:15:59 [Promotor] INFO  c.example.model.PromotoraConciertos - 1733300159017| Promotora: Repongo 2
+2024-12-04 09:15:59 [Fan-1] INFO  com.example.model.FanGrupo - 1733300159016|				 Fan 1: Hola!
+2024-12-04 09:15:59 [Fan-5] INFO  com.example.model.FanGrupo - 1733300159017|				 Fan 5: Hola!
+2024-12-04 09:15:59 [Fan-4] INFO  com.example.model.FanGrupo - 1733300159016|				 Fan 4: Hola!
+2024-12-04 09:15:59 [Fan-2] INFO  com.example.model.FanGrupo - 1733300159016|				 Fan 2: Hola!
+2024-12-04 09:15:59 [Fan-3] INFO  com.example.model.FanGrupo - 1733300159016|				 Fan 3: Hola!
+2024-12-04 09:15:59 [Promotor] INFO  c.example.model.WebCompraConciertos - 1733300159021| WebCompra: Reposición: Ahora hay 2
+2024-12-04 09:15:59 [Fan-1] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 1: Intento comprar entrada
+2024-12-04 09:15:59 [Fan-4] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 4: Intento comprar entrada
+2024-12-04 09:15:59 [Fan-1] INFO  c.example.model.WebCompraConciertos - 1733300159021| WebCompra: Entrada comprada, quedan: 1
+2024-12-04 09:15:59 [Fan-2] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 2: Intento comprar entrada
+2024-12-04 09:15:59 [Fan-3] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 3: Intento comprar entrada
+2024-12-04 09:15:59 [Fan-1] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 1: Compré! Llevo 1
+2024-12-04 09:15:59 [Fan-4] INFO  c.example.model.WebCompraConciertos - 1733300159021| WebCompra: Entrada comprada, quedan: 0
+2024-12-04 09:15:59 [Fan-5] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 5: Intento comprar entrada
+2024-12-04 09:15:59 [Fan-1] INFO  com.example.model.FanGrupo - 1733300159021|				 Fan 1: (dormir zzzz)
+2024-12-04 09:15:59 [Fan-3] INFO  c.example.model.WebCompraConciertos - 1733300159022| WebCompra: SOLD OUT! Esperamos a que repongan entradas
+2024-12-04 09:15:59 [Fan-4] INFO  com.example.model.FanGrupo - 1733300159022|				 Fan 4: Compré! Llevo 1
+2024-12-04 09:15:59 [Fan-2] INFO  c.example.model.WebCompraConciertos - 1733300159022| WebCompra: SOLD OUT! Esperamos a que repongan entradas
+2024-12-04 09:15:59 [Fan-4] INFO  com.example.model.FanGrupo - 1733300159022|				 Fan 4: (dormir zzzz)
+2024-12-04 09:15:59 [Fan-5] INFO  c.example.model.WebCompraConciertos - 1733300159022| WebCompra: SOLD OUT! Esperamos a que repongan entradas
+2024-12-04 09:16:01 [Fan-4] INFO  com.example.model.FanGrupo - 1733300161410|				 Fan 4: Intento comprar entrada
+2024-12-04 09:16:01 [Fan-4] INFO  c.example.model.WebCompraConciertos - 1733300161410| WebCompra: SOLD OUT! Esperamos a que repongan entradas
+2024-12-04 09:16:01 [Fan-1] INFO  com.example.model.FanGrupo - 1733300161843|				 Fan 1: Intento comprar entrada
+2024-12-04 09:16:01 [Fan-1] INFO  c.example.model.WebCompraConciertos - 1733300161843| WebCompra: SOLD OUT! Esperamos a que repongan entradas
